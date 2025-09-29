@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --background: #070707;
+  --foreground: #80ff00;
+  --accent: #e6e6e6;
+  --base: #060606;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-base: var(--base);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Hack, monospace;
+  overflow-y: hidden; /* hides vertical scrollbar */
+  overflow-x: hidden; /* hides horizontal scrollbar */
+}
+
+/* Smooth scroll behavior with speed limit */
+html {
+  scroll-behavior: smooth;
+  scroll-snap-type: y mandatory;
+  scroll-padding-top: 0;
+  scroll-snap-stop: always;
+}
+
+/* Section transitions */
+section {
+  transition: transform 0.5s ease-out;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+/* Hide scrollbar but keep functionality */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Optional: Add a subtle fade effect when scrolling */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+section {
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* Add a small delay to scroll events */
+* {
+  scroll-behavior: smooth;
+  scroll-snap-type: y mandatory;
+  scroll-snap-stop: always;
+}
