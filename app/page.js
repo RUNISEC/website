@@ -19,7 +19,12 @@ export default function Home() {
             >
                 <div className="max-w-4xl mx-auto px-4 text-center">
                     <div className="flex flex-col items-center justify-center min-h-[50vh]">
-                        <pre className="text-xl bg-gradient-to-r from-green-500 via-green-500 to-blue-500 text-transparent bg-clip-text font-mono leading-none">
+                        <pre 
+                            className="text-xl bg-gradient-to-r from-green-500 via-green-500 to-blue-500 text-transparent bg-clip-text font-mono leading-none"
+                            style={{
+                                fontSize: 'clamp(0.2rem, 4vw, 1rem)'
+                            }}
+                        >
                             {asciiArt}
                         </pre>
                     </div>
@@ -141,9 +146,9 @@ export default function Home() {
                         </div>
                         <div className="bg-background p-4 rounded-lg shadow-md">
                             <h3 className="text-lg font-semibold mb-2">
-                                Faculty Sponsor
+                                Vice President
                             </h3>
-                            <p className="text-accent/80">Ophir Bear</p>
+                            <p className="text-accent/80">Nir Lichtman</p>
                         </div>
                     </div>
                 </div>
