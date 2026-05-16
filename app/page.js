@@ -100,17 +100,6 @@ export default function Home() {
                         <span className="font-semibold">Time:</span> Every
                         XXXXXX, X:XX PM
                     </p>
-                    <p className="text-accent/80 mb-4">
-                        <span className="font-semibold">Discord:</span>{" "}
-                        <Link
-                            href="https://discord.gg/UhYE8JD3bA"
-                            className="text-accent hover:underline"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            Join our Discord!
-                        </Link>
-                    </p>
                     <p className="text-accent/80">
                         No prior experience required! We welcome students of all
                         skill levels who are interested in cybersecurity. Come
